@@ -5,7 +5,7 @@ Install
 2. Open up the download and go through the installer.
 
 How to Use:
-1) Type in the link of wherever the quiz is held (e.g. the Google Forms link given by a teacher) in the searchbox and press "GO". 
+1) Type in the link of wher the secure testing is supposed to be held(e.g. a Google Forms link) in the searchbox and press "GO". 
 
 Note: The website must use https encryption in order for Secure Vault to find it. 
 
