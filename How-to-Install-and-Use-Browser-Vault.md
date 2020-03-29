@@ -1,6 +1,6 @@
 
 Install
-1. Go to [download link ](https://3axes.github.io/browservault ) and click on the appropriate download button.
+1. Go to the [download link ](https://3axes.github.io/browservault ) and click on the appropriate download button.
 
 2. Open up the download and go through the installer.
 
