@@ -1,6 +1,6 @@
 
 Install
-1. Go to the [download link](https://3axes.github.io/browservault) and click on the appropriate download button for your machine.
+1. Go to the [download link](https://0x0216.github.io/browservault) and click on the appropriate download button for your machine.
 Warning: Make sure you have JDK/JRE version 10. 
 
 2. Click the logo and a file should start downloading.
