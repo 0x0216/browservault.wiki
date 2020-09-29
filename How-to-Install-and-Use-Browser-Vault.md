@@ -16,7 +16,7 @@ Students
 
 
 (unfinished)Teachers: 
-1) On https://3axes.github.io/browservault paste the link of your test into the search bar and the number of students taking your test.
+1) On https://0x0216.github.io/browservault paste the link of your test into the search bar and the number of students taking your test.
 
 2) Retrieve your code, and give it to your students, who should paste it into their applications. When people enter the test, an ID tracker should pop up, along with that student's name.
 
